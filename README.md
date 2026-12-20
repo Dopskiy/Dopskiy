@@ -48,6 +48,11 @@ Seeking internship and placement opportunities in cybersecurity and network secu
 ![HTML](https://img.shields.io/badge/HTML-071D35?style=for-the-badge&logo=html5)
 ![CSS](https://img.shields.io/badge/CSS-071D35?style=for-the-badge)
 
+### Embedded Systems & Electronics**
+
+ESP32-S3 · Arduino · LVGL · IoT · Firmware Development ·
+3D Modelling · Hardware Integration · Troubleshooting
+
 ---
 
 ## Featured Projects
@@ -87,6 +92,24 @@ Both implementations produced matching results using the same synthetic log file
 [![View Project](https://img.shields.io/badge/VIEW_PROJECT-00BCD4?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Dopskiy/security-log-analyser)
 
 ---
+
+### ESP32 Smart Clock — Embedded Systems & IoT
+
+An independent engineering project combining embedded
+firmware development, electronics, IoT connectivity
+and custom 3D enclosure design.
+
+- ESP32-S3 microcontroller with a 2.8-inch touchscreen.
+- C++, Arduino Framework and LVGL.
+- Wi-Fi connectivity and NTP time synchronisation.
+- Interactive clock, calendar and alarm functionality.
+- Custom 3D enclosure with STL and STEP models.
+- Hardware integration and practical troubleshooting.
+
+**Status:** Firmware completed — final enclosure assembly pending.
+
+[View Project Repository](https://github.com/Dopskiy/esp32-smart-clock)
+
 
 ### 02 — Secure Corporate Network
 
